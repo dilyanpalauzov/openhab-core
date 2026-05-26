@@ -42,7 +42,7 @@ import org.osgi.service.component.annotations.Reference;
  * @author Kai Kreuzer - Initial contribution
  * @author Dan Cunningham - Keep icon lookups inside the icons folder
  */
-@Component(immediate = true, service = { IconProvider.class })
+@Component(immediate = true, service = IconProvider.class)
 @NonNullByDefault
 public class CustomIconProvider extends AbstractResourceIconProvider {
 

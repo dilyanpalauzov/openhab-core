@@ -47,7 +47,7 @@ import org.slf4j.LoggerFactory;
  * @author Florian Hotze - Refactored to OSGi service
  * @author Mark Herwege - DecimalType and QuantityType overrides
  */
-@Component(immediate = true, service = BusEvent.class)
+@Component(immediate = true)
 @NonNullByDefault
 public class BusEventImpl implements BusEvent {
     private static final String AUTOMATION_SOURCE = "org.openhab.core.automation.module.script";

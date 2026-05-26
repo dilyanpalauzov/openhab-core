@@ -44,7 +44,7 @@ import org.osgi.service.component.annotations.Reference;
  * @author Miguel Álvarez - Initial contribution
  * @author Dan Cunningham - Keyword spotting dialogs
  */
-@Component(service = AudioDialogProvider.class)
+@Component
 @NonNullByDefault
 public class AudioDialogProviderImpl implements AudioDialogProvider {
     private final VoiceManager voiceManager;

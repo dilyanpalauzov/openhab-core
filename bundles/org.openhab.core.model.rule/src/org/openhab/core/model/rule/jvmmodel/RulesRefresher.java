@@ -52,7 +52,7 @@ import org.slf4j.LoggerFactory;
  * @author Maoliang Huang - refactor
  * @author Leo Siepel - Preserve action changes during initial rule reload
  */
-@Component(immediate = true, service = {})
+@Component(service = {})
 @NonNullByDefault
 public class RulesRefresher implements ReadyTracker {
 

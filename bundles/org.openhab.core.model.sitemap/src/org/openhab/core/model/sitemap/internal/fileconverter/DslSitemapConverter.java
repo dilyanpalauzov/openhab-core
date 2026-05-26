@@ -100,7 +100,7 @@ import org.osgi.service.component.annotations.Reference;
  * @author Mark Herwege - Add support for confirmation dialog for commands
  */
 @NonNullByDefault
-@Component(immediate = true, service = { SitemapSerializer.class, SitemapParser.class })
+@Component(immediate = true)
 public class DslSitemapConverter implements SitemapSerializer, SitemapParser {
 
     private final ModelRepository modelRepository;

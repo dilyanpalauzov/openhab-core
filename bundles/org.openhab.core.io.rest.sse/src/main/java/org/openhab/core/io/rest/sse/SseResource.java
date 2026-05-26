@@ -85,7 +85,7 @@ import jakarta.ws.rs.sse.SseEventSink;
  * @author Wouter Born - Rework SSE item state sinks for dropping Glassfish
  * @author Wouter Born - Migrated to OpenAPI annotations
  */
-@Component(service = { RESTResource.class, SsePublisher.class })
+@Component
 @JakartarsResource
 @JakartarsName(SseResource.PATH_EVENTS)
 @JakartarsApplicationSelect("(" + JakartarsWhiteboardConstants.JAKARTA_RS_NAME + "=" + RESTConstants.JAX_RS_NAME + ")")

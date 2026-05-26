@@ -67,7 +67,7 @@ import jakarta.ws.rs.core.SecurityContext;
 @NonNullByDefault
 @HttpWhiteboardServletName(CommonWebSocketServlet.SERVLET_PATH)
 @HttpWhiteboardServletPattern(CommonWebSocketServlet.SERVLET_PATH + "/*")
-@Component(immediate = true, service = { Servlet.class })
+@Component(immediate = true, service = Servlet.class )
 public class CommonWebSocketServlet extends JettyWebSocketServlet {
     @Serial
     private static final long serialVersionUID = 1L;

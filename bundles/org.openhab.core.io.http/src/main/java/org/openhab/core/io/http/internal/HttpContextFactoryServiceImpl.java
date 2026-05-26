@@ -25,7 +25,7 @@ import org.osgi.service.servlet.context.ServletContextHelper;
  *
  * @author Henning Treu - Initial contribution
  */
-@Component(service = HttpContextFactoryService.class)
+@Component
 public class HttpContextFactoryServiceImpl implements HttpContextFactoryService {
 
     private WrappingHttpContext httpContext;

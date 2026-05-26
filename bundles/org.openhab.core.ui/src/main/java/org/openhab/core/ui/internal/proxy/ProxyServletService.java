@@ -89,7 +89,7 @@ import jakarta.servlet.http.HttpServletResponse;
  * @author Dan Cunningham - Require the user role, same answer for all unusable widgets
  */
 @NonNullByDefault
-@Component(immediate = true, configurationPid = "org.openhab.sitemap")
+@Component(configurationPid = "org.openhab.sitemap")
 public class ProxyServletService extends HttpServlet {
 
     /** the alias for this servlet */
